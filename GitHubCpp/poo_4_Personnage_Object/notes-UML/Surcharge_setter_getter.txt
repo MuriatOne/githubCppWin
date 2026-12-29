@@ -1,0 +1,65 @@
+une class peut permettre lors d'une instanciation une surcharge. C'est à dire de créer un objet de plus d'une façon.
+
+Ci dessous un exemple, la class peut créer un objet soit 
+
+par Variable 
+
+1. Par défaut  Arme()
+2. par surcharge Arme(std::string nom, int degats)
+
+***********Arme.h (la même contenu 'par variable' ou par 'pointeur' )******************
+
+#ifndef DEF_ARME
+#define DEF_ARME
+
+#include <iostream>
+#include <string>
+
+class Arme
+{
+public:
+
+    Arme(); 
+    Arme(std::string nom, int degats);
+    void changer(std::string nom, int degats);
+    void afficher();
+    int getDegats() const;
+
+private:
+
+    std::string m_nom;
+    int m_degats;
+};
+
+#endif
+
+***************Arme.cpp***************
+
+#include "Arme.h"
+
+using namespace std;
+
+Arme::Arme() : m_nom("Epée rouillée"), m_degats(10)
+{
+}
+
+Arme::Arme(string nom, int degats) : m_nom(nom), m_degats(degats)
+{
+}
+
+void Arme::changer(string nom, int degats)
+{
+    m_nom = nom;
+    m_degats = degats;
+}
+
+void Arme::afficher()
+{
+    cout << "Arme : " << m_nom << " (Dégâts : " << m_degats << ")" << endl;
+}
+
+int Arme::getDegats() const
+{
+    return m_degats;
+}
+ 

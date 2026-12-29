@@ -1,0 +1,7 @@
+﻿  Personnage.cpp
+C:\Users\rmuri\Documents\Mes Documents\FORMATION\C++\githubCpp\poo_4_Personnage_Pointeur\Personnage.cpp(41,33): error C2228: la partie gauche de '.getDegats' doit avoir un class/struct/union
+  C:\Users\rmuri\Documents\Mes Documents\FORMATION\C++\githubCpp\poo_4_Personnage_Pointeur\Personnage.cpp(41,33):
+  le type est 'Arme *'
+  C:\Users\rmuri\Documents\Mes Documents\FORMATION\C++\githubCpp\poo_4_Personnage_Pointeur\Personnage.cpp(41,33):
+  voulez-vous utiliser '->' à la place ?
+  

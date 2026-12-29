@@ -1,0 +1,6 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: Le répertoire intermédiaire (poo_4_Pe.d4904739\x64\Debug\) contient des fichiers partagés provenant d'un autre projet (poo_4_Personnage_pointeur.vcxproj). Cela peut entraîner un comportement de nettoyage et de regénération incorrect.
+  Arme.cpp
+  main.cpp
+  Personnage.cpp
+  Génération de code en cours...
+  poo_4.vcxproj -> C:\Users\rmuri\Documents\Mes Documents\FORMATION\C++\githubCpp\poo_4_Personnage_Object\x64\Debug\poo_4_Personnage_Object.exe
